@@ -1,0 +1,6 @@
+publication_id,title,filing_date,applicant,inventor,claim_number,claim_type,claim_text
+CN-12345678,Method for Water Purification,2023-05-01,Beijing Tech Co.,Zhang Wei,1,independent,A method for purifying water.
+CN-12345678,Method for Water Purification,2023-05-01,Beijing Tech Co.,Zhang Wei,2,dependent,"The method of claim 1, futher comprising..."
+CN-98765432,Solar Panel Efficiency System,2023-08-15,Shanghai Energy Ltd.,Li Fang,1,independent,A system for improving solar panel efficiency.
+CN-98765432,Solar Panel Efficiency System,2023-08-15,Shanghai Energy Ltd.,Li Fang,2,dependent,"The system of claim 1, wherein the panel comprises..."
+CN-98765432,Solar Panel Efficiency System,2023-08-15,Shanghai Energy Ltd.,Li Fang,3,dependent,"The system of claim 2, further including..."
